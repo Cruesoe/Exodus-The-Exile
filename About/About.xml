@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Exodus: The Exile</name>
+  <author>Cruesoe</author>
+  <modVersion>261129</modVersion>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <packageId>cruesoe.exodustheexile</packageId>
+  <description>A starting scenario for the Exodus pack. One tribesperson, exiled for blasphemy, starts with no knowledge and nothing but tribal wear.</description>
+</ModMetaData>
