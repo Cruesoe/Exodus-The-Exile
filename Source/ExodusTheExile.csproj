@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>ExodusTheExile</RootNamespace>
+    <AssemblyName>ExodusTheExile</AssemblyName>
+    <Nullable>enable</Nullable>
+    <UnityModules>CoreModule</UnityModules>
+  </PropertyGroup>
+</Project>
