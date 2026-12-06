@@ -1,0 +1,27 @@
+[b]A starting scenario for the Exodus pack: one tribesperson, exiled for blasphemy, with no research and nothing but tribal wear.[/b]
+
+The blood machines came for your village, and when you asked whether the old ways were wrong, your tribe cast you out. You know only one thing for certain: you are getting off this planet.
+
+[h2]Features[/h2]
+[list]
+[*]A new scenario, The Exile: one colonist aged 18 to 30, picked from eight, arriving on foot with no possessions.
+[*]The exile starts with no research at all, not even a vanilla tribe's starting projects.
+[*]The exile has a tribal backstory and wears only cloth tribal wear.
+[*]Children born in the colony grow up with tribal backstories, as in a vanilla tribal start.
+[*]With Ideology, the exile's ideoligion may take the Transhumanist meme, which a vanilla tribe can't.
+[*]With Royalty, the Empire treats the exiles as it treats vanilla player factions, not as a permanent enemy.
+[/list]
+
+[h2]Compatibility[/h2]
+Built for the Exodus pack, and works without it.
+Safe to add to an existing save. Don't remove it from a game started with The Exile.
+[h2]A note on AI[/h2]
+I have used AI in the development of my mods.
+
+I've spent 30 years of my adult life working in IT. I'm even part of an AI team. AI is here to stay, and it's a tool: used correctly, it makes development more streamlined. It doesn't replace human oversight, and it should not be used by those who don't understand its output.
+
+I understand the concerns some people have about AI, and I agree with many of them. AI should not be used for art. It should not be used to take people's jobs, or as an alternative to paying workers.
+
+I use it to streamline my development process: to analyze errors, to collect comments from Steam, Reddit and Discord, and to organize them into to-do lists. In short, it does what I can do, but quicker. Used correctly, it can greatly enhance the whole development process and life cycle.
+
+Ultimately, I make mods for myself, things I want. If you want them too, great.
